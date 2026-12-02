@@ -1,33 +1,183 @@
+```html
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Spoorthi's Website</title>
-    <style>
-        body {
-            margin: 0;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            color: white;
-            background: linear-gradient(135deg, #0f2027, #203a70, #2c5364);
-        }
-        h1 {
-            font-size: 45px;
-            color: #ffffff;
-        }
-        p {
-            font-size: 25px;
-            color: #ffd166;
-        }
-    </style>
+<title>Spoorthi | Student Space</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b3a, #145da0, #3b82b8);
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: #071b3a;
+}
+
+nav h2 {
+    color: #7dd3fc;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.hero span {
+    color: #7dd3fc;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #dbeafe;
+}
+
+button {
+    margin-top: 25px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 25px;
+    background: #7dd3fc;
+    color: #071b3a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+h2.title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #bae6fd;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 30px;
+    width: 230px;
+    text-align: center;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.23);
+}
+
+.card h3 {
+    color: #7dd3fc;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.motivation {
+    text-align: center;
+    padding: 55px 20px;
+    margin-top: 30px;
+    background: rgba(0,0,0,0.15);
+}
+
+.motivation h2 {
+    color: #7dd3fc;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #071b3a;
+    color: #bae6fd;
+}
+</style>
 </head>
+
 <body>
-    <div>
-        <h1>Welcome to My Website!</h1>
-        <p>Spoorthi</p>
+
+<nav>
+    <h2>SPOORTHI.</h2>
+    <a href="#home">Home</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Welcome to My <span>Study Space!</span></h1>
+    <p>Hello! I'm <b>Spoorthi</b> 📚</p>
+    <p>A student passionate about learning, technology and innovation.</p>
+
+    <button onclick="studyMessage()">Start Learning</button>
+</div>
+
+<h2 class="title">Explore My Academic World</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>💻 Programming</h3>
+        <p>Learning programming languages and developing coding skills.</p>
     </div>
+
+    <div class="card">
+        <h3>🖥️ Computer Science</h3>
+        <p>Exploring technology, algorithms and computer systems.</p>
+    </div>
+
+    <div class="card">
+        <h3>📐 Mathematics</h3>
+        <p>Building logical thinking and problem-solving abilities.</p>
+    </div>
+
+</div>
+
+<div class="motivation">
+    <h2>Keep Learning, Keep Growing! 🚀</h2>
+    <p>Every day is a new opportunity to learn something new.</p>
+</div>
+
+<footer>
+    © 2026 Spoorthi | Designed with 💙
+</footer>
+
+<script>
+function studyMessage() {
+    alert("Believe in yourself! Keep learning and achieve your goals. 📚");
+}
+</script>
+
 </body>
 </html>
+```
