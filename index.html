@@ -1,11 +1,178 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Website</title>
+    <title>Spoorthi Rajeswari | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5fb;
+            color: #24344d;
+        }
+
+        header {
+            background: linear-gradient(120deg, #142d59, #2876b9);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+            color: #dbeafe;
+        }
+
+        nav {
+            background: #102448;
+            padding: 16px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            padding: 35px 10%;
+        }
+
+        h2 {
+            color: #205b96;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .details {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            line-height: 2;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 210px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000010;
+            border-bottom: 4px solid #378bd0;
+        }
+
+        .card h3 {
+            color: #2876b9;
+        }
+
+        footer {
+            background: #102448;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
+
 <body>
+
+<header>
     <h1>Spoorthi Rajeswari</h1>
-    <p>Registration Number: 24BCE7877</p>
-    <p>B.Tech - Computer Science and Engineering (Core), VIT-AP</p>
+    <p>B.Tech | Computer Science and Engineering (Core)</p>
+    <p>VIT-AP University</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#courses">Courses</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="details">
+        <p><b>Name:</b> Spoorthi Rajeswari</p>
+        <p><b>Registration Number:</b> 24BCE7877</p>
+        <p><b>Degree:</b> B.Tech</p>
+        <p><b>Branch:</b> Computer Science and Engineering (Core)</p>
+        <p><b>University:</b> VIT-AP University</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Programming Fundamentals</p>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <p>Programming and DSA</p>
+        </div>
+
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="card">
+            <h3>AWS</h3>
+            <p>Cloud Computing</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="courses">
+    <h2>Courses & Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>IBM</h3>
+            <p>Advanced Generative AI Course</p>
+            <p>Successfully Completed</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Data Structures and Algorithms</p>
+        </div>
+
+        <div class="card">
+            <h3>AWS</h3>
+            <p>Cloud Computing Fundamentals</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Spoorthi Rajeswari | Student Portfolio</p>
+</footer>
+
 </body>
 </html>
