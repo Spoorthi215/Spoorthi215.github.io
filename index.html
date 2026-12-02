@@ -1,8 +1,7 @@
-```html
 <!DOCTYPE html>
 <html>
 <head>
-<title>Spoorthi | Student Space</title>
+<title>Spoorthi | Student Portal</title>
 
 <style>
 * {
@@ -13,19 +12,20 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #071b3a, #145da0, #3b82b8);
-    color: white;
+    background: #f3f4fc;
+    color: #202b50;
 }
 
 nav {
+    background: #202b50;
+    padding: 22px 8%;
     display: flex;
     justify-content: space-between;
-    padding: 22px 8%;
-    background: #071b3a;
+    align-items: center;
 }
 
 nav h2 {
-    color: #7dd3fc;
+    color: #c4b5fd;
 }
 
 nav a {
@@ -35,7 +35,9 @@ nav a {
 
 .hero {
     text-align: center;
-    padding: 75px 20px;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #202b50, #465b91);
+    color: white;
 }
 
 .hero h1 {
@@ -44,86 +46,86 @@ nav a {
 }
 
 .hero span {
-    color: #7dd3fc;
+    color: #c4b5fd;
 }
 
 .hero p {
     font-size: 18px;
     line-height: 1.8;
-    color: #dbeafe;
+    color: #e0e7ff;
 }
 
 button {
     margin-top: 25px;
-    padding: 13px 28px;
+    padding: 13px 30px;
     border: none;
-    border-radius: 25px;
-    background: #7dd3fc;
-    color: #071b3a;
+    border-radius: 8px;
+    background: #a78bfa;
+    color: #202b50;
     font-weight: bold;
     cursor: pointer;
 }
 
 button:hover {
-    background: white;
+    background: #c4b5fd;
 }
 
-h2.title {
+.title {
     text-align: center;
-    margin-bottom: 30px;
-    color: #bae6fd;
+    margin: 45px 0 30px;
+    font-size: 28px;
 }
 
 .cards {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 22px;
-    padding: 20px;
+    gap: 25px;
+    padding: 10px 20px 55px;
 }
 
 .card {
-    background: rgba(255,255,255,0.13);
-    border: 1px solid rgba(255,255,255,0.2);
-    padding: 30px;
-    width: 230px;
+    background: white;
+    width: 240px;
+    padding: 30px 22px;
     text-align: center;
-    border-radius: 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(32,43,80,0.09);
     transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    background: rgba(255,255,255,0.23);
 }
 
 .card h3 {
-    color: #7dd3fc;
+    color: #6554a5;
     margin-bottom: 15px;
 }
 
 .card p {
+    color: #626b80;
     line-height: 1.6;
 }
 
 .motivation {
     text-align: center;
-    padding: 55px 20px;
-    margin-top: 30px;
-    background: rgba(0,0,0,0.15);
+    background: #e5e1fa;
+    padding: 45px 20px;
 }
 
 .motivation h2 {
-    color: #7dd3fc;
-    margin-bottom: 15px;
+    color: #202b50;
+    margin-bottom: 12px;
 }
 
 footer {
+    background: #202b50;
+    color: white;
     text-align: center;
     padding: 20px;
-    background: #071b3a;
-    color: #bae6fd;
 }
+
 </style>
 </head>
 
@@ -136,48 +138,47 @@ footer {
 
 <div class="hero" id="home">
     <h1>Welcome to My <span>Study Space!</span></h1>
-    <p>Hello! I'm <b>Spoorthi</b> 📚</p>
-    <p>A student passionate about learning, technology and innovation.</p>
+    <p>Hello, I'm Spoorthi.</p>
+    <p>A student passionate about learning and technology.</p>
 
-    <button onclick="studyMessage()">Start Learning</button>
+    <button onclick="studyMessage()">Explore My Studies</button>
 </div>
 
-<h2 class="title">Explore My Academic World</h2>
+<h2 class="title">My Academic Interests</h2>
 
 <div class="cards">
 
     <div class="card">
-        <h3>💻 Programming</h3>
+        <h3>Programming</h3>
         <p>Learning programming languages and developing coding skills.</p>
     </div>
 
     <div class="card">
-        <h3>🖥️ Computer Science</h3>
-        <p>Exploring technology, algorithms and computer systems.</p>
+        <h3>Computer Science</h3>
+        <p>Exploring algorithms, technology and computer systems.</p>
     </div>
 
     <div class="card">
-        <h3>📐 Mathematics</h3>
-        <p>Building logical thinking and problem-solving abilities.</p>
+        <h3>Mathematics</h3>
+        <p>Improving logical thinking and problem-solving abilities.</p>
     </div>
 
 </div>
 
 <div class="motivation">
-    <h2>Keep Learning, Keep Growing! 🚀</h2>
-    <p>Every day is a new opportunity to learn something new.</p>
+    <h2>Learn Today, Lead Tomorrow!</h2>
+    <p>Every small step in learning brings you closer to success.</p>
 </div>
 
 <footer>
-    © 2026 Spoorthi | Designed with 💙
+    © 2026 Spoorthi | Student Academic Website
 </footer>
 
 <script>
 function studyMessage() {
-    alert("Believe in yourself! Keep learning and achieve your goals. 📚");
+    alert("Welcome to my academic space! Keep learning and growing.");
 }
 </script>
 
 </body>
 </html>
-```
