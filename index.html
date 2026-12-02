@@ -1,184 +1,180 @@
+```html
 <!DOCTYPE html>
 <html>
 <head>
-<title>Spoorthi | Student Portal</title>
+    <title>Spoorthi Rajeswari | Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5fb;
+            color: #24344d;
+        }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f3f4fc;
-    color: #202b50;
-}
+        header {
+            background: linear-gradient(120deg, #142d59, #2876b9);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
 
-nav {
-    background: #202b50;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
 
-nav h2 {
-    color: #c4b5fd;
-}
+        header p {
+            font-size: 17px;
+            color: #dbeafe;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-}
+        nav {
+            background: #102448;
+            padding: 16px;
+            text-align: center;
+        }
 
-.hero {
-    text-align: center;
-    padding: 85px 20px;
-    background: linear-gradient(135deg, #202b50, #465b91);
-    color: white;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
 
-.hero h1 {
-    font-size: 42px;
-    margin-bottom: 18px;
-}
+        section {
+            padding: 35px 10%;
+        }
 
-.hero span {
-    color: #c4b5fd;
-}
+        h2 {
+            color: #205b96;
+            text-align: center;
+            margin-bottom: 25px;
+        }
 
-.hero p {
-    font-size: 18px;
-    line-height: 1.8;
-    color: #e0e7ff;
-}
+        .details {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            line-height: 2;
+            box-shadow: 0 4px 15px #00000010;
+        }
 
-button {
-    margin-top: 25px;
-    padding: 13px 30px;
-    border: none;
-    border-radius: 8px;
-    background: #a78bfa;
-    color: #202b50;
-    font-weight: bold;
-    cursor: pointer;
-}
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
 
-button:hover {
-    background: #c4b5fd;
-}
+        .card {
+            background: white;
+            padding: 25px;
+            width: 210px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000010;
+            border-bottom: 4px solid #378bd0;
+        }
 
-.title {
-    text-align: center;
-    margin: 45px 0 30px;
-    font-size: 28px;
-}
+        .card h3 {
+            color: #2876b9;
+        }
 
-.cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    padding: 10px 20px 55px;
-}
+        footer {
+            background: #102448;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
 
-.card {
-    background: white;
-    width: 240px;
-    padding: 30px 22px;
-    text-align: center;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(32,43,80,0.09);
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-}
-
-.card h3 {
-    color: #6554a5;
-    margin-bottom: 15px;
-}
-
-.card p {
-    color: #626b80;
-    line-height: 1.6;
-}
-
-.motivation {
-    text-align: center;
-    background: #e5e1fa;
-    padding: 45px 20px;
-}
-
-.motivation h2 {
-    color: #202b50;
-    margin-bottom: 12px;
-}
-
-footer {
-    background: #202b50;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-</style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
 
 <body>
 
+<header>
+    <h1>Spoorthi Rajeswari</h1>
+    <p>B.Tech | Computer Science and Engineering (Core)</p>
+    <p>VIT-AP University</p>
+</header>
+
 <nav>
-    <h2>SPOORTHI.</h2>
-    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#courses">Courses</a>
 </nav>
 
-<div class="hero" id="home">
-    <h1>Welcome to My <span>Study Space!</span></h1>
-    <p>Hello, I'm Spoorthi.</p>
-    <p>A student passionate about learning and technology.</p>
+<section id="about">
+    <h2>About Me</h2>
 
-    <button onclick="studyMessage()">Explore My Studies</button>
-</div>
-
-<h2 class="title">My Academic Interests</h2>
-
-<div class="cards">
-
-    <div class="card">
-        <h3>Programming</h3>
-        <p>Learning programming languages and developing coding skills.</p>
+    <div class="details">
+        <p><b>Name:</b> Spoorthi Rajeswari</p>
+        <p><b>Registration Number:</b> 24BCE7877</p>
+        <p><b>Degree:</b> B.Tech</p>
+        <p><b>Branch:</b> Computer Science and Engineering (Core)</p>
+        <p><b>University:</b> VIT-AP University</p>
     </div>
+</section>
 
-    <div class="card">
-        <h3>Computer Science</h3>
-        <p>Exploring algorithms, technology and computer systems.</p>
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Programming Fundamentals</p>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <p>Programming and DSA</p>
+        </div>
+
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="card">
+            <h3>AWS</h3>
+            <p>Cloud Computing</p>
+        </div>
+
     </div>
+</section>
 
-    <div class="card">
-        <h3>Mathematics</h3>
-        <p>Improving logical thinking and problem-solving abilities.</p>
+<section id="courses">
+    <h2>Courses & Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>IBM</h3>
+            <p>Advanced Generative AI Course</p>
+            <p>Successfully Completed</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Data Structures and Algorithms</p>
+        </div>
+
+        <div class="card">
+            <h3>AWS</h3>
+            <p>Cloud Computing Fundamentals</p>
+        </div>
+
     </div>
-
-</div>
-
-<div class="motivation">
-    <h2>Learn Today, Lead Tomorrow!</h2>
-    <p>Every small step in learning brings you closer to success.</p>
-</div>
+</section>
 
 <footer>
-    © 2026 Spoorthi | Student Academic Website
+    <p>© 2026 Spoorthi Rajeswari | Student Portfolio</p>
 </footer>
-
-<script>
-function studyMessage() {
-    alert("Welcome to my academic space! Keep learning and growing.");
-}
-</script>
 
 </body>
 </html>
+```
